@@ -1,4 +1,4 @@
-# Game Dev Craft (`game-dev-craft`)
+# Game Dev Craft
 
 An engine-agnostic Agent Skill that equips AI coding agents with practical, production-grade knowledge of real-time game engineering, covering **lighting, shadows, reflections, ray tracing, PBR materials, geometry/LODs, atmosphere, water, foliage, cameras, post-processing, upscaling, character animation, VFX, physics, game feel, spatial audio, world building, and GPU/frame performance**.
 
