@@ -62,21 +62,7 @@ npx skills add 07shb7/Game-Dev-Craft-Skill
 Copy the `game-dev-craft/` directory into your agent's skills folder:
 
 - **Project-local (recommended for teams):** `.agents/skills/game-dev-craft/`
-- **Global (Antigravity):** `~/.gemini/config/skills/game-dev-craft/`
-- **Global (generic agents):** `~/.agents/skills/game-dev-craft/`
-
----
-
-## Publishing Checklist
-
-To make this skill publicly installable:
-
-1. Review `SKILL.md` and all files under `references/`.
-2. Switch the GitHub repository visibility from **Private** to **Public** when ready.
-3. Share the install command so any user can add it to their AI coding agent:
-   ```bash
-   npx skills add 07shb7/Game-Dev-Craft-Skill
-   ```
+- **Global:** `~/.agents/skills/game-dev-craft/`
 
 ---
 
