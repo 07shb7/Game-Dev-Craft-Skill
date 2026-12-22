@@ -61,7 +61,7 @@ npx skills add 07shb7/Game-Dev-Craft-Skill
 ### Manual Installation
 Copy the `game-dev-craft/` directory into your agent's skills folder:
 
-- **Project-local (recommended for teams):** `.agents/skills/game-dev-craft/`
+- **Project-local:** `.agents/skills/game-dev-craft/`
 - **Global:** `~/.agents/skills/game-dev-craft/`
 
 ---
